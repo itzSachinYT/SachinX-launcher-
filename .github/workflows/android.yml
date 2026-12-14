@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-22.04.
     env:
       GPLAY_KEYSTORE_PASSWORD: ${{ secrets.GPLAY_KEYSTORE_PASSWORD }}
       CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
@@ -21,7 +21,7 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
 
-      - name: Get JRE 8
+      - name: Get         with:JRE 8
         uses: dawidd6/action-download-artifact@v9
         with:
           workflow: build.yml
@@ -93,7 +93,7 @@ jobs:
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
-        with:
+
           name: app-debug (recommended)
           path: out/app-debug.*
 
